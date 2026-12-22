@@ -1,0 +1,10 @@
+bin/
+obj/
+*.o
+*.exe
+*.tmp
+*.larc
+*.depend
+*.layout
+data/*.csv
+data/*.log
