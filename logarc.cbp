@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="logarc" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="logarc">
+				<Option output="bin/Release/logarc" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/logarc/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+			<Target title="tests">
+				<Option output="bin/Release/logarc_tests" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/tests/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+			<Target title="tests-debug">
+				<Option output="bin/Debug/logarc_tests" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/tests-debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add option="-O0" />
+					<Add option="-D_GLIBCXX_DEBUG" />
+				</Compiler>
+			</Target>
+			<Target title="bench">
+				<Option output="bin/Release/logarc_bench" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/bench/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+			<Target title="prepare-data">
+				<Option output="bin/Release/prepare_hdfs" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/prepare-data/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-std=c++17" />
+			<Add option="-Wall" />
+			<Add option="-Wextra" />
+			<Add directory="include" />
+		</Compiler>
+		<Linker>
+			<Add option="-static" />
+		</Linker>
+		<Unit filename="apps/logarc_main.cpp">
+			<Option target="logarc" />
+		</Unit>
+		<Unit filename="apps/prepare_hdfs_main.cpp">
+			<Option target="prepare-data" />
+		</Unit>
+		<Unit filename="bench/bench_main.cpp">
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="include/logarc/archive.hpp" />
+		<Unit filename="include/logarc/archive_format.hpp" />
+		<Unit filename="include/logarc/block_index.hpp" />
+		<Unit filename="include/logarc/bytes.hpp" />
+		<Unit filename="include/logarc/column_codec.hpp" />
+		<Unit filename="include/logarc/line_parser.hpp" />
+		<Unit filename="include/logarc/lzh.hpp" />
+		<Unit filename="include/logarc/template_matcher.hpp" />
+		<Unit filename="include/logarc/workload.hpp" />
+		<Unit filename="src/archive_reader.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="src/archive_writer.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="src/block_index.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="src/bytes.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="src/column_codec.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="src/line_parser.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="src/lzh.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="src/template_matcher.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="src/workload.cpp">
+			<Option target="logarc" />
+			<Option target="tests" />
+			<Option target="tests-debug" />
+			<Option target="bench" />
+		</Unit>
+		<Unit filename="tests/test_main.cpp">
+			<Option target="tests" />
+			<Option target="tests-debug" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
