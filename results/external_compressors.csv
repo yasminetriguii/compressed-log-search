@@ -1,0 +1,13 @@
+dataset,compressor,bytes,ratio
+HDFS,gzip -6,1323954,11.037
+HDFS,gzip -9,1258504,11.611
+HDFS,zstd -3,1324104,11.036
+HDFS,zstd -19,864087,16.911
+HDFS,xz -6,912712,16.010
+HDFS,xz -9e,802776,18.202
+synthetic,gzip -6,5176396,5.361
+synthetic,gzip -9,5083016,5.459
+synthetic,zstd -3,5518065,5.029
+synthetic,zstd -19,4059227,6.836
+synthetic,xz -6,3933768,7.054
+synthetic,xz -9e,3917620,7.083

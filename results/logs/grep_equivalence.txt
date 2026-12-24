@@ -1,0 +1,4 @@
+HDFS_100k.log: 500 queries identical to grep, 7400063 matching lines compared
+BGL.log: 500 queries identical to grep, 57533 matching lines compared
+OpenSSH.log: 500 queries identical to grep, 131724 matching lines compared
+Linux.log: 500 queries identical to grep, 72328 matching lines compared

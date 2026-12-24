@@ -1,0 +1,8 @@
+dataset,lines_per_block,ratio,bytes_read_pct,present_median_us,absent_median_us
+HDFS,1024,18.88,3.3,1790,104
+HDFS,2048,21.41,6.0,2981,92
+HDFS,4096,23.32,10.5,4048,77
+HDFS,8192,26.97,14.3,7312,70
+HDFS,16384,28.49,20.8,10067,65
+HDFS,32768,30.15,35.6,15294,65
+HDFS,65536,29.95,52.2,29305,73

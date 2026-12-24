@@ -1,0 +1,21 @@
+[ ok ] crc32 matches the published check value               1 checks
+[ ok ] varint and zigzag round trip                         12 checks
+[ ok ] lzh round trip over varied inputs                    42 checks
+[ ok ] lzh length-limited Huffman codes                      1 checks
+[ ok ] lzh survives 3000 damaged streams                     1 checks
+[ ok ] parser separates template and variables               3 checks
+[ ok ] column encodings round trip                       40096 checks
+[ ok ] shared dictionary grouping                            4 checks
+[ ok ] typed encoding smaller than text                      1 checks
+[ ok ] filters: no false negatives, FPR in bounds        51017 checks
+[ ok ] inverted index postings                               3 checks
+[ ok ] template matcher verdicts                             8 checks
+[ ok ] archive round trip: edge cases                       33 checks
+[ ok ] archive round trip: every option                     20 checks
+[ ok ] search equals scan: service log                    1191 checks
+[ ok ] search equals scan: random text                    7041 checks
+[ ok ] damaged archives are rejected                       301 checks
+[ ok ] invalid queries are usage errors                      2 checks
+[ ok ] pruning skips unrelated blocks                        2 checks
+
+19 of 19 cases passed, 99779 checks

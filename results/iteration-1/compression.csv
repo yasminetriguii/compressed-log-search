@@ -1,0 +1,11 @@
+dataset,layout,bytes,ratio,pack_mb_s,unpack_mb_s
+HDFS,text + LZ77/Huffman,1259931,11.598,56.25,1048.12
+HDFS,columns only,756847,19.307,37.06,438.90
+HDFS,columns + typed,609856,23.960,28.39,311.13
+HDFS,columns + shared,538970,27.112,50.79,532.83
+HDFS,columns + typed + shared,456527,32.008,40.48,377.48
+synthetic,text + LZ77/Huffman,5325981,5.210,19.99,673.19
+synthetic,columns only,5503358,5.042,31.49,200.87
+synthetic,columns + typed,5010379,5.538,25.93,260.99
+synthetic,columns + shared,5380369,5.158,26.58,241.79
+synthetic,columns + typed + shared,5012691,5.536,23.02,163.88
