@@ -16,9 +16,24 @@
 #include "logarc/template_matcher.hpp"
 #include "logarc/workload.hpp"
 
+#ifdef _WIN32
+#include <direct.h>
+#else
+#include <sys/stat.h>
+#endif
+
 using namespace logarc;
 
 namespace {
+
+// Ignores "already exists"; opening the first CSV reports any real problem.
+void makeDirectory(const std::string& path) {
+#ifdef _WIN32
+    _mkdir(path.c_str());
+#else
+    mkdir(path.c_str(), 0755);
+#endif
+}
 
 const char kPath[] = "logarc_bench.tmp";
 constexpr size_t kChunk = size_t(1) << 20;
@@ -269,6 +284,7 @@ int main(int argc, char** argv) {
         std::setvbuf(stdout, nullptr, _IONBF, 0);  // show progress inside IDE consoles
         const std::string input = argc > 1 ? argv[1] : "data/HDFS_100k.log";
         const std::string dir = argc > 2 ? argv[2] : "results";
+        makeDirectory(dir);
         const uint64_t maxLines = argc > 3 ? std::strtoull(argv[3], nullptr, 10) : 1000000;
         std::ifstream f(input, std::ios::binary);
         if (!f) throw Error(ErrorCode::Io, "cannot open " + input + " (see docs/DATA.md)");
